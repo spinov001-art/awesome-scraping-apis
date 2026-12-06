@@ -37,6 +37,7 @@ Web scraping is fragile. Sites change their HTML, add CAPTCHAs, block your IP. T
 |-----|------|-----------|------|
 | [Clearbit](https://clearbit.com/) | Company enrichment | 50 req/mo | API Key |
 | [Hunter.io](https://hunter.io/api) | Email finder, verification | 25 searches/mo | API Key |
+| [GMapsScraper AI](https://gmapsscraper.io/) | Google Maps leads (names, phones, emails) | 10 credits free | API Key |
 | [BuiltWith](https://api.builtwith.com/) | Technology profiling | 1 lookup free | API Key |
 | [Crunchbase](https://data.crunchbase.com/) | Startup funding data | Limited | API Key |
 | [OpenCorporates](https://api.opencorporates.com/) | Company registrations | 500 req/day | API Key |
